@@ -2,7 +2,7 @@
 
 # $\color{#7CC8FF}{\textsf{\Huge Thim Core System}}$
 
-**Plus de 125 réglages, tous modifiables en jeu.**
+**Plugin de gestion de serveur Nova-Life, réglable en jeu.**
 
 [**Télécharger ThimCoreSystem.dll**](https://github.com/ThimDev/Thim-Core-System/releases/latest/download/ThimCoreSystem.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/8DG7AsMDC)
 
@@ -10,10 +10,10 @@
 
 ---
 
-Le plugin de gestion complet pour Nova-Life. Tu ouvres $\color{#7CC8FF}{\textsf{/core panel}}$ et tu règles tout depuis le jeu, sans jamais toucher au JSON.
+Un plugin de gestion pour Nova-Life. Presque tout se règle en jeu avec $\color{#7CC8FF}{\textsf{/core panel}}$, le fichier JSON reste là si besoin.
 
 > [!TIP]
-> Chaque module s'allume et s'éteint seul. Un module coupé n'enregistre même pas ses commandes.
+> Tu peux couper chaque module séparément. Ses commandes disparaissent avec.
 
 ## $\color{#7CC8FF}{\textsf{Les modules}}$
 
@@ -23,13 +23,13 @@ Le plugin de gestion complet pour Nova-Life. Tu ouvres $\color{#7CC8FF}{\textsf{
 **Communauté** · événements programmés, sondages, votes, stats
 **Modération** · mots surveillés, alertes staff, inactifs, connexions, anti-spam de commandes, logs **Discord**
 
-## $\color{#7CC8FF}{\textsf{Tout se règle en jeu}}$
+## $\color{#7CC8FF}{\textsf{Configuration}}$
 
-Commandes, permissions, messages, horaires, couleurs des panneaux… $\color{#F5C542}{\textsf{125+ paramètres}}$ modifiables depuis le panel. Chaque changement est enregistré tout de suite.
+Il y a $\color{#F5C542}{\textsf{125+ paramètres}}$ dans le panel : commandes, permissions, messages, horaires, couleurs. Les changements sont sauvegardés directement.
 
 ## $\color{#7CC8FF}{\textsf{Commandes}}$
 
-| Commande | Ce que ça fait |
+| Commande | Rôle |
 | --- | --- |
 | `/core panel` | Ouvre la configuration complète |
 | `/core admin` | Ouvre l'administration |
@@ -41,7 +41,7 @@ Commandes, permissions, messages, horaires, couleurs des panneaux… $\color{#F5
 <details>
 <summary><b>Toutes les commandes</b></summary>
 
-| Commande | Ce que ça fait |
+| Commande | Rôle |
 | --- | --- |
 | `/core clearlag` | Nettoie le sol |
 | `/core stats` | Statistiques |
@@ -57,10 +57,10 @@ Commandes, permissions, messages, horaires, couleurs des panneaux… $\color{#F5
 ## $\color{#7CC8FF}{\textsf{Installation}}$
 
 1. Arrête le serveur.
-2. Glisse `ThimCoreSystem.dll` dans le dossier `Plugins`.
-3. Relance.
+2. Mets `ThimCoreSystem.dll` dans `Plugins`.
+3. Redémarre.
 
-Le guide complet est dans [INSTALLATION.md](INSTALLATION.md).
+Détails dans [INSTALLATION.md](INSTALLATION.md).
 
 ---
 
