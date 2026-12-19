@@ -1,69 +1,71 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Thim Core System"></p>
+<div align="center">
 
-<p align="center"><a href="https://github.com/ThimDev/Thim-Core-System/releases/latest/download/ThimCoreSystem.dll"><img src="assets/download.svg" height="56" alt="Télécharger ThimCoreSystem.dll"></a></p>
+# $\color{#7CC8FF}{\textsf{\Huge Thim Core System}}$
 
-Thim Core System est un plugin de gestion modulaire pour les serveurs Nova-Life Amboise. Il centralise l'administration, les annonces, les événements, les redémarrages, la maintenance, les statistiques et plusieurs outils de contrôle dans une seule interface.
+**Plus de 125 réglages, tous modifiables en jeu.**
 
-<p align="center"><img src="assets/features.svg" width="100%" alt="Fonctionnalités"></p>
+[**Télécharger ThimCoreSystem.dll**](https://github.com/ThimDev/Thim-Core-System/releases/latest/download/ThimCoreSystem.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/8DG7AsMDC)
 
-## Commandes principales
-
-Le préfixe `core` est utilisé par défaut. Il peut être modifié depuis la configuration.
-
-| Commande | Fonction |
-| --- | --- |
-| `/core panel` | Ouvrir le panneau complet de configuration |
-| `/core admin` | Ouvrir le panneau d'administration |
-| `/core annonce <message>` | Diffuser une annonce |
-| `/core clearlag` | Nettoyer les objets au sol |
-| `/core restart [secondes] [raison]` | Programmer un redémarrage |
-| `/core maintenance on\|off [raison]` | Gérer le mode maintenance |
-| `/core stats` | Afficher les statistiques |
-| `/core heure <0-23>` | Régler l'heure de référence |
-| `/core meteo <type>` | Modifier la météo |
-| `/core reload` | Recharger la configuration |
-| `/core aide` | Afficher l'aide et les exemples |
-| `/pub [message]` | Publier une annonce d'entreprise |
-| `/sondage` | Créer et gérer un sondage |
-| `/vote [numéro]` | Participer au sondage actif |
-| `/event` | Créer et gérer un événement |
-| `/uptime` | Afficher le temps de fonctionnement |
-| `/serverinfo` | Afficher l'état du serveur |
-
-## Permissions
-
-Les niveaux d'administration sont configurables séparément pour les commandes et les panneaux. Les commandes destinées aux joueurs peuvent rester publiques ou être limitées selon les besoins du serveur.
-
-## Fichiers de configuration
-
-Le plugin utilise les fichiers suivants :
-
-```text
-Plugins/ThimouteCoreSystem/ThimouteCoreSystemConfig.json
-Plugins/ThimouteCoreSystem/ThimouteCoreSystemConfig.exemple.json
-```
-
-`ThimouteCoreSystemConfig.json` est la configuration active.
-
-`ThimouteCoreSystemConfig.exemple.json` contient un exemple complet et n'est jamais chargé par le plugin.
-
-## Installation
-
-1. Arrête le serveur.
-2. Place `ThimCoreSystem.dll` dans le dossier `Plugins`.
-3. Redémarre le serveur.
-
-La procédure complète est dans [INSTALLATION.md](INSTALLATION.md).
-
-## Compatibilité
-
-- Nova-Life Amboise
-- Plugin serveur autonome, aucune dépendance
-
-## Distribution
-
-La DLL compilée est disponible dans les [Releases](../../releases). Le code source n'est pas publié.
+</div>
 
 ---
 
-<p align="center"><sub>Créé &amp; imaginé par Thimoute · Propulsé par CookYourServ · <a href="https://discord.gg/8DG7AsMDC">Support Discord</a></sub></p>
+Le plugin de gestion complet pour Nova-Life. Tu ouvres $\color{#7CC8FF}{\textsf{/core panel}}$ et tu règles tout depuis le jeu, sans jamais toucher au JSON.
+
+> [!TIP]
+> Chaque module s'allume et s'éteint seul. Un module coupé n'enregistre même pas ses commandes.
+
+## $\color{#7CC8FF}{\textsf{Les modules}}$
+
+**Communication** · accueil, annonces, rotations, messages à heure fixe, pubs d'entreprise
+**Serveur** · redémarrages avec compte à rebours, maintenance, nettoyage du sol, historique
+**Environnement** · heure, cycle jour et nuit, météo annoncée aux joueurs
+**Communauté** · événements programmés, sondages, votes, stats
+**Modération** · mots surveillés, alertes staff, inactifs, connexions, anti-spam de commandes, logs **Discord**
+
+## $\color{#7CC8FF}{\textsf{Tout se règle en jeu}}$
+
+Commandes, permissions, messages, horaires, couleurs des panneaux… $\color{#F5C542}{\textsf{125+ paramètres}}$ modifiables depuis le panel. Chaque changement est enregistré tout de suite.
+
+## $\color{#7CC8FF}{\textsf{Commandes}}$
+
+| Commande | Ce que ça fait |
+| --- | --- |
+| `/core panel` | Ouvre la configuration complète |
+| `/core admin` | Ouvre l'administration |
+| `/core annonce <message>` | Envoie une annonce |
+| `/core restart [secondes] [raison]` | Programme un redémarrage |
+| `/core maintenance on\|off` | Active ou coupe la maintenance |
+| `/event` · `/sondage` · `/vote` | Événements et sondages |
+
+<details>
+<summary><b>Toutes les commandes</b></summary>
+
+| Commande | Ce que ça fait |
+| --- | --- |
+| `/core clearlag` | Nettoie le sol |
+| `/core stats` | Statistiques |
+| `/core heure <0-23>` | Règle l'heure |
+| `/core meteo <type>` | Change la météo |
+| `/core reload` | Recharge la configuration |
+| `/core aide` | Aide et exemples |
+| `/pub [message]` | Annonce d'entreprise |
+| `/uptime` · `/serverinfo` | État du serveur |
+
+</details>
+
+## $\color{#7CC8FF}{\textsf{Installation}}$
+
+1. Arrête le serveur.
+2. Glisse `ThimCoreSystem.dll` dans le dossier `Plugins`.
+3. Relance.
+
+Le guide complet est dans [INSTALLATION.md](INSTALLATION.md).
+
+---
+
+<div align="center">
+
+<sub>Créé &amp; imaginé par **Thimoute** · Propulsé par **CookYourServ**</sub>
+
+</div>
