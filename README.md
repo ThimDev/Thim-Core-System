@@ -4,7 +4,7 @@
 
 **Plugin de gestion de serveur Nova-Life, réglable en jeu.**
 
-[**Télécharger ThimCoreSystem.dll**](https://github.com/ThimDev/Thim-Core-System/releases/latest/download/ThimCoreSystem.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/8DG7AsMDC)
+[**Télécharger ThimCoreSystem.dll**](https://github.com/ThimDev/Thim-Core-System/releases/latest/download/ThimCoreSystem.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/4T2pZX9kYu)
 
 </div>
 
